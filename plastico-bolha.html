@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Plástico Bolha</title>
+<title>TESTE DO DAVI</title>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -97,7 +97,7 @@
   <div class="temas" id="temas"></div>
 
   <div class="folha" id="folha"></div>
-  <p class="msg" id="msg">Arrasta o dedo pra estourar várias de uma vez 💕</p>
+  <p class="msg" id="msg">Arrasta o dedo pra estourar várias de uma vez mano!</p>
 
 <script>
 const folha = document.getElementById('folha');
@@ -151,7 +151,7 @@ document.getElementById('btnSom').onclick = e => {
 };
 
 /* ---------- Partículas ---------- */
-const enfeites = ['💗','✨','🫧','💕','🌸'];
+const enfeites = ['BOA!','AEE!','AI','UI','OMG!'];
 function particulas(x,y,n=3){
   for(let i=0;i<n;i++){
     const p=document.createElement('div');
@@ -179,9 +179,7 @@ function confete(){
 
 /* ---------- Mensagens ---------- */
 const mensagens = [
-  'Isso, solta a tensão 💕','Respira fundo... e estoura 🫧','Você tá indo muito bem ✨',
-  'Que barulhinho bom né?','Cada bolha leva um pouquinho do estresse 🌸','Devagarinho, sem pressa 💗',
-  'Você merece esse momento de paz','Mais uma... e mais uma 😌'
+  'NAO SEI MANO',
 ];
 function mostraMsg(t){
   msg.textContent=t; msg.classList.remove('fade'); void msg.offsetWidth; msg.classList.add('fade');
@@ -240,7 +238,7 @@ document.getElementById('btnNova').onclick=()=>novaFolha();
 document.getElementById('btnTam').onclick=()=>{
   tamI=(tamI+1)%tamanhos.length;
   novaFolha(false);
-  mostraMsg(['Bolhas grandonas 🫧','Tamanho médio 💕','Bolhinhas pequenas ✨'][tamI]);
+  mostraMsg(['Bolhas grandonas (LAELE)','Tamanho médio ','Bolhinhas pequenas '][tamI]);
 };
 
 novaFolha(false);
